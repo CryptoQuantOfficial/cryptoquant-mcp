@@ -4,7 +4,7 @@ import { join } from "node:path";
 
 import { DEFAULT_MCP_URL } from "./config.js";
 
-export const API_KEY_URL = "https://cryptoquant.com/account/api";
+export const API_KEY_URL = "https://cryptoquant.com/settings/api";
 
 export type ApiKeySource = "env" | "credentials";
 

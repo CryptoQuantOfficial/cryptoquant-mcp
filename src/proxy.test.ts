@@ -115,7 +115,7 @@ describe("startProxy", () => {
     io.send(INITIALIZE);
     const rejected = await io.response(1);
     expect(rejected).toMatchObject({ jsonrpc: "2.0", id: 1, error: { code: API_KEY_REJECTED } });
-    expect((rejected as { error: { message: string } }).error.message).toContain("https://cryptoquant.com/account/api");
+    expect((rejected as { error: { message: string } }).error.message).toContain("https://cryptoquant.com/settings/api");
 
     remote.setMode("ok");
     io.send({ ...INITIALIZE, id: 11 });

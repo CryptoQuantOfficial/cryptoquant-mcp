@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- The API key link now points to `https://cryptoquant.com/settings/api`. The old `https://cryptoquant.com/account/api` returns 404. Affects the setup message printed without a key, the README, CONTRIBUTING and the `CRYPTOQUANT_API_KEY` description in `server.json`.
+
 ## [1.0.0] - 2026-10-02
 
 ### Changed (breaking)

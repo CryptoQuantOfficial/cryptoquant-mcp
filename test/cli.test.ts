@@ -50,7 +50,7 @@ describe("cryptoquant-mcp CLI", () => {
     expect(result.code).toBe(1);
     expect(result.stdout).toBe("");
     expect(result.stderr).toContain("CRYPTOQUANT_API_KEY");
-    expect(result.stderr).toContain("https://cryptoquant.com/account/api");
+    expect(result.stderr).toContain("https://cryptoquant.com/settings/api");
     expect(result.stderr).toContain("https://mcp.cryptoquant.com/mcp");
   });
 

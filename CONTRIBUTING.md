@@ -8,7 +8,7 @@ Thank you for your interest in contributing to CryptoQuant MCP Server! This guid
 
 - Node.js v18+
 - npm
-- [CryptoQuant API key](https://cryptoquant.com/account/api)
+- [CryptoQuant API key](https://cryptoquant.com/settings/api)
 
 ### Local Development Setup
 

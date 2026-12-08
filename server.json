@@ -26,7 +26,7 @@
       "environmentVariables": [
         {
           "name": "CRYPTOQUANT_API_KEY",
-          "description": "Your CryptoQuant API key (https://cryptoquant.com/account/api)",
+          "description": "Your CryptoQuant API key (https://cryptoquant.com/settings/api)",
           "isRequired": true,
           "isSecret": true
         },

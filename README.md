@@ -68,7 +68,7 @@ Then run `/mcp` in Claude Code to sign in.
 
 ## Local install (npx proxy)
 
-For clients that only support local (stdio) servers. Requires Node.js 18+ and a [CryptoQuant API key](https://cryptoquant.com/account/api).
+For clients that only support local (stdio) servers. Requires Node.js 18+ and a [CryptoQuant API key](https://cryptoquant.com/settings/api).
 
 ```json
 {

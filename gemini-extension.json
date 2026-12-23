@@ -1,0 +1,12 @@
+{
+  "name": "cryptoquant",
+  "version": "1.0.0",
+  "description": "Bitcoin and crypto on-chain data: exchange flows, MVRV, SOPR, derivatives, plus CryptoQuant Research and QuickTake.",
+  "mcpServers": {
+    "cryptoquant": {
+      "type": "http",
+      "url": "https://mcp.cryptoquant.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "cryptoquant",
+  "displayName": "CryptoQuant",
+  "version": "1.0.2",
+  "description": "Bitcoin and crypto on-chain data for Claude and AI agents: exchange flows, MVRV, SOPR, OHLCV prices, market data, and CryptoQuant Research & QuickTake, through the hosted MCP server at https://mcp.cryptoquant.com/mcp.",
+  "author": {
+    "name": "CryptoQuant",
+    "url": "https://cryptoquant.com"
+  },
+  "homepage": "https://docs.cryptoquant.com/guides/mcp-remote",
+  "repository": "https://github.com/CryptoQuantOfficial/cryptoquant-mcp",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": ["bitcoin", "crypto", "on-chain", "ethereum", "exchange-flows", "mvrv", "sopr", "market-data", "research", "mcp", "ai-agents"],
+  "documentationUrl": "https://docs.cryptoquant.com/guides/mcp-remote",
+  "supportUrl": "https://cryptoquant.com/contact-us",
+  "privacyPolicyUrl": "https://cryptoquant.com/privacy-policy",
+  "termsOfServiceUrl": "https://cryptoquant.com/terms-of-service",
+  "mcpServers": {
+    "cryptoquant": {
+      "type": "http",
+      "url": "https://mcp.cryptoquant.com/mcp"
+    }
+  }
+}

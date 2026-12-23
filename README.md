@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/cryptoquant-mcp.svg)](https://www.npmjs.com/package/cryptoquant-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CryptoQuant MCP server](https://glama.ai/mcp/servers/CryptoQuantOfficial/cryptoquant-mcp/badges/score.svg)](https://glama.ai/mcp/servers/CryptoQuantOfficial/cryptoquant-mcp)
 
 CryptoQuant on-chain, market, and derivatives data, plus CryptoQuant Research and QuickTake insights, for AI agents through the [Model Context Protocol](https://modelcontextprotocol.io).
 
@@ -9,6 +10,7 @@ This repository contains:
 
 - **Remote server setup** for `https://mcp.cryptoquant.com/mcp` (recommended; you sign in with OAuth)
 - **An Agent Plugins / Cursor plugin** (`plugin.json`, `mcp.json`, `skills/`) that connects to the remote server and teaches the agent which metric answers which question
+- **A Gemini CLI extension** (`gemini-extension.json`, `GEMINI.md`) and **a Claude Code plugin manifest** (`.claude-plugin/plugin.json`) for the same remote server
 - **A local stdio proxy** (`npx cryptoquant-mcp`) for clients that cannot connect to remote MCP servers. It forwards every message to the remote server unchanged.
 
 <!-- TODO: demo GIF (to be recorded by the CryptoQuant team) -->
@@ -65,6 +67,18 @@ claude mcp add --transport http cryptoquant https://mcp.cryptoquant.com/mcp
 ```
 
 Then run `/mcp` in Claude Code to sign in.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/CryptoQuantOfficial/cryptoquant-mcp
+```
+
+Then run `/mcp auth cryptoquant` in Gemini CLI to sign in.
+
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=cryptoquant&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.cryptoquant.com%2Fmcp%22%7D)
 
 ## Local install (npx proxy)
 
@@ -143,6 +157,12 @@ npm run build
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Support and privacy
+
+- Support: <https://cryptoquant.com/contact-us>
+- Privacy policy: <https://cryptoquant.com/privacy-policy>
+- Terms of service: <https://cryptoquant.com/terms-of-service>
 
 ## License
 

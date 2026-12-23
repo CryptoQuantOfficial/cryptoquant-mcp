@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- Gemini CLI extension manifest (`gemini-extension.json`) and context file (`GEMINI.md`), so the repository can be installed with `gemini extensions install` and listed in the Gemini CLI extensions gallery.
+- Claude Code plugin manifest (`.claude-plugin/plugin.json`) with the remote server and a 512×512 icon (`assets/icon.png`).
+- README: Glama badge, Add to Kiro install link, and support and privacy links.
+
+### Changed
+
+- `server.json` now matches version 1.0.1 published on the official MCP Registry: new description, `websiteUrl` `https://cryptoquant.com/mcp`, `registryBaseUrl` for the npm package, and `CRYPTOQUANT_API_KEY` as the only listed environment variable. The proxy itself is unchanged and still reads `CRYPTOQUANT_MCP_URL`.
+
 ### Fixed
 
 - The API key link now points to `https://cryptoquant.com/settings/api`. The old `https://cryptoquant.com/account/api` returns 404. Affects the setup message printed without a key, the README, CONTRIBUTING and the `CRYPTOQUANT_API_KEY` description in `server.json`.

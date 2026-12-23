@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.cryptoquant/mcp-server",
   "title": "CryptoQuant",
-  "description": "Query cryptocurrency on-chain data, OHLCV prices, market data, and Research & QuickTake insights.",
-  "version": "1.0.0",
-  "websiteUrl": "https://userguide.cryptoquant.com/api/mcp-server-beta/remote-mcp-recommended",
+  "description": "Bitcoin & crypto on-chain data for Claude, ChatGPT and AI agents: exchange flows, MVRV, SOPR.",
+  "version": "1.0.1",
+  "websiteUrl": "https://cryptoquant.com/mcp",
   "repository": {
     "url": "https://github.com/CryptoQuantOfficial/cryptoquant-mcp",
     "source": "github"
@@ -18,6 +18,7 @@
   "packages": [
     {
       "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "cryptoquant-mcp",
       "version": "1.0.0",
       "transport": {
@@ -29,11 +30,6 @@
           "description": "Your CryptoQuant API key (https://cryptoquant.com/settings/api)",
           "isRequired": true,
           "isSecret": true
-        },
-        {
-          "name": "CRYPTOQUANT_MCP_URL",
-          "description": "Overrides the remote server URL (default https://mcp.cryptoquant.com/mcp)",
-          "isRequired": false
         }
       ]
     }

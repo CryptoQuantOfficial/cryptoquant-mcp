@@ -76,6 +76,10 @@ gemini extensions install https://github.com/CryptoQuantOfficial/cryptoquant-mcp
 
 Then run `/mcp auth cryptoquant` in Gemini CLI to sign in.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=cryptoquant&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.cryptoquant.com%2Fmcp%22%7D)
+
 ## Local install (npx proxy)
 
 For clients that only support local (stdio) servers. Requires Node.js 18+ and a [CryptoQuant API key](https://cryptoquant.com/settings/api).
@@ -153,6 +157,12 @@ npm run build
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Support and privacy
+
+- Support: <https://cryptoquant.com/contact-us>
+- Privacy policy: <https://cryptoquant.com/privacy-policy>
+- Terms of service: <https://cryptoquant.com/terms-of-service>
 
 ## License
 

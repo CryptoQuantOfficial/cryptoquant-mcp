@@ -8,7 +8,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Gemini CLI extension manifest (`gemini-extension.json`) and context file (`GEMINI.md`), so the repository can be installed with `gemini extensions install` and listed in the Gemini CLI extensions gallery.
 - Claude Code plugin manifest (`.claude-plugin/plugin.json`) with the remote server and a 512×512 icon (`assets/icon.png`).
-- Glama badge in the README.
+- README: Glama badge, Add to Kiro install link, and support and privacy links.
 
 ### Changed
 
